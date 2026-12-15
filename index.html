@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liyanda &amp; Wiwid - Undangan</title>
+<meta property="og:title" content="Liyanda &amp; Wiwid - Undangan">
+<meta property="og:description" content="Minggu, 3 Januari 2027">
+<meta property="og:image" content="https://mengundang.digital/assets/01m76fcw75vaepffbx8apm6cea/8e6ac44c565adbbe.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f2e9;--kartu:#fffdf8;--teks:#453b32;--aksen:#8b6b45;--garis:#e3d7c3;--gelap:#3b3129}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:#e9e1d3;color:var(--teks);font:300 16px/1.7 Jost,sans-serif}
+body.kunci{overflow:hidden}
+main{max-width:480px;margin:auto;background:var(--bg);overflow:hidden}
+section{padding:64px 26px;text-align:center}
+h1,.script{font-family:'Great Vibes',cursive;font-weight:400;line-height:1.2}
+h1{font-size:58px}
+h2{font:400 42px/1.2 'Great Vibes',cursive;color:var(--aksen);margin-bottom:24px}
+h3{font:500 25px/1.3 'Cormorant Garamond',serif;margin:8px 0}
+.kecil{font-size:12px;letter-spacing:.25em;text-transform:uppercase}
+#cover{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:30px;text-align:center;color:#fff8ea;
+ background:radial-gradient(circle at 50% 30%,#5a4939,#2d251e);transition:transform 1.3s cubic-bezier(.65,0,.25,1),opacity 1.2s ease,visibility 0s 1.3s}
+#cover.buka{transform:translateY(-35%);opacity:0;visibility:hidden}
+.btn{display:inline-block;border:1px solid currentColor;border-radius:99px;padding:11px 28px;background:none;color:inherit;font:400 14px Jost;letter-spacing:.08em;text-decoration:none;cursor:pointer}
+.btn.isi{background:var(--aksen);border-color:var(--aksen);color:#fff}
+.btn:disabled{opacity:.5}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:18px;color:#fff;
+ background:linear-gradient(#0004,#0008),url(https://mengundang.digital/assets/01m76fcw75vaepffbx8apm6cea/8e6ac44c565adbbe.jpg) center/cover var(--gelap)}
+blockquote{font:italic 400 20px/1.6 'Cormorant Garamond',serif}
+.kartu{background:var(--kartu);border:1px solid var(--garis);border-radius:160px 160px 18px 18px;padding:48px 22px 30px;margin-top:28px}
+.kartu a{color:var(--aksen)}
+.gelap{background:var(--gelap);color:#f6ecdc}.gelap h2{color:#d8bb8e}
+.hitung{display:flex;gap:8px;justify-content:center;margin:24px 0}
+.hitung div{flex:1;border:1px solid #fff3;border-radius:12px;padding:10px 0;font-size:11px}
+.hitung b{display:block;font:500 28px 'Cormorant Garamond'}
+.galeri{columns:2;column-gap:10px}
+.galeri img{width:100%;display:block;margin-bottom:10px;border-radius:12px;cursor:zoom-in}
+#besar{position:fixed;inset:0;z-index:20;background:#000e;display:none;align-items:center;justify-content:center;padding:16px}
+#besar img{max-width:100%;max-height:100%}
+.kisah{border-left:1px solid var(--aksen);text-align:left;padding-left:22px;display:grid;gap:30px;margin:0 12px}
+form{background:var(--kartu);border:1px solid var(--garis);border-radius:18px;padding:24px 18px;display:grid;gap:12px;text-align:left;margin-top:20px}
+form h3{text-align:center}
+form p{font-size:13px;text-align:center}
+input,select,textarea{width:100%;padding:11px;border:1px solid var(--garis);border-radius:10px;background:#fff;font:300 16px Jost;color:var(--teks)}
+.status{min-height:1.5em;color:var(--aksen)}
+#daftar{display:grid;gap:10px;margin-top:16px;max-height:420px;overflow-y:auto;text-align:left}
+#daftar div{background:var(--kartu);border-radius:12px;padding:12px 15px;overflow-wrap:anywhere}
+#daftar b{font-weight:500;display:block}
+#musik{position:fixed;right:16px;bottom:16px;z-index:5;width:46px;height:46px;border-radius:50%;border:0;background:var(--aksen);color:#fff;font-size:20px;cursor:pointer}
+.muncul{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s}
+.muncul.tampak{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div id="cover">
+  <div class="kecil">Undangan pernikahan</div>
+  <h1>Liyanda<br>&amp; Wiwid</h1>
+  <div>Kepada Yth. Bapak/Ibu/Saudara/i<h3 class="tamu">Tamu Undangan</h3></div>
+  <button class="btn" id="buka">Buka Undangan</button>
+</div>
+
+<main>
+<section class="hero">
+  <div class="kecil">Kami akan menikah</div>
+  <h1>Liyanda<br>&amp; Wiwid</h1>
+  <div class="kecil">3 . 01 . 2027</div>
+  <div>Kepada Yth. Bapak/Ibu/Saudara/i<h3 class="tamu">Tamu Undangan</h3></div>
+</section>
+
+<section class="muncul">
+  <blockquote>Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.</blockquote>
+  <p class="kecil" style="margin-top:18px">QS. Ar-Rum: 21</p>
+</section>
+
+<section class="muncul" style="padding-top:10px">
+  <h2>Mempelai</h2>
+  <p>Dengan memohon rahmat dan rida Allah SWT, kami bermaksud menyelenggarakan acara pernikahan kami. Merupakan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  <div class="kartu">
+    <div class="script" style="font-size:38px">Liyanda</div>
+    <h3>Liyanda Eka Safitri</h3><p>Putri pertama<br>Bapak Imron &amp; Ibu Hidayah</p>
+    <a href="https://instagram.com/liyanda_e" target="_blank" rel="noopener">@liyanda_e</a>
+  </div>
+  <div class="kartu">
+    <div class="script" style="font-size:38px">Wiwid</div>
+    <h3>Mukhamad Wiwid Setiawan</h3><p>Putra Pertama<br>Bapak Hamad &amp; Ibu Samiatin</p>
+    <a href="https://instagram.com/m.wiwid.s" target="_blank" rel="noopener">@m.wiwid.s</a>
+  </div>
+</section>
+
+<section class="gelap muncul">
+  <h2>Hari Bahagia Kami</h2>
+  <h3>Resepsi</h3>
+  <p>Minggu, 3 Januari 2027<br>Pukul 13.00 WIB - selesai</p>
+  <div class="hitung" id="hitung"></div>
+  <h3>Kediaman mempelai Pria</h3>
+  <p>Dsn. Kagulan, RT 01, RW 01, Desa Janti, Kecamatan Mojoagung, Kabupaten Jombang</p>
+  <p style="margin-top:22px"><a class="btn" href="https://maps.app.goo.gl/wA4YJwdiqG6gdfNR6" target="_blank" rel="noopener">Lihat Lokasi</a></p>
+</section>
+
+<section class="muncul">
+  <h2>Galeri</h2>
+  <div class="galeri" id="galeri"></div>
+</section>
+
+<section class="muncul" style="padding-top:10px">
+  <h2>Kisah Kami</h2>
+  <div class="kisah">
+    <div><div class="kecil">4 Januari 2026</div><h3>Pertama bertemu</h3></div>
+    <div><div class="kecil">27 September 2026</div><h3>Lamaran</h3><p>Dua keluarga bertemu dan menyepakati hari bahagia.</p></div>
+  </div>
+</section>
+
+<section class="muncul" style="padding-top:10px">
+  <h2>Kirim Doa &amp; Ucapan</h2>
+  <form data-jenis="rsvp">
+    <h3>Konfirmasi Kehadiran</h3>
+    <p>Ucapan di formulir ini hanya dibaca kedua mempelai.</p>
+    <input name="nama" placeholder="Nama" maxlength="80" required>
+    <select name="hadir"><option>Hadir</option><option>Tidak hadir</option></select>
+    <label>Jumlah orang<input name="jumlah" type="number" min="1" max="20" value="1"></label>
+    <textarea name="ucapan" rows="3" maxlength="1000" placeholder="Ucapan (opsional)"></textarea>
+    <button class="btn isi">Kirim</button>
+    <p class="status" role="status"></p>
+  </form>
+  <form data-jenis="tamu">
+    <h3>Buku Tamu</h3>
+    <p>Ucapan di sini tampil untuk semua tamu.</p>
+    <input name="nama" placeholder="Nama" maxlength="80" required>
+    <textarea name="ucapan" rows="3" maxlength="1000" placeholder="Ucapan" required></textarea>
+    <button class="btn isi">Kirim</button>
+    <p class="status" role="status"></p>
+  </form>
+  <div id="daftar"></div>
+</section>
+
+<section class="gelap muncul">
+  <p>Atas kehadiran dan doa restu Bapak/Ibu/Saudara/i, kami ucapkan terima kasih.</p>
+  <h2 style="margin:24px 0 8px">Liyanda &amp; Wiwid</h2>
+  <p>#LiyandaWiwid</p>
+</section>
+</main>
+
+<div id="besar"><img alt=""></div>
+<button id="musik" aria-label="Putar atau hentikan musik">♪</button>
+<audio id="lagu" loop preload="auto" src="https://mengundang.digital/music/canon-in-d.mp3"></audio>
+
+<script>
+// ===================== PENGATURAN =====================
+const URL_SCRIPT = "https://script.google.com/macros/s/AKfycbznGpKjO1wm5Z7J64Wl2j-Cl3xA0I5R7Aj02MVq5_VrzIGyTkVpeyE-81R0yVxqAMQ-Ag/exec";
+const PAKAI_PEMBUKA = true;   // true = ada tombol Buka Undangan (fade ke atas), false = langsung tampil
+const A = "https://mengundang.digital/assets/01m76fcw75vaepffbx8apm6cea/";
+const FOTO = [
+  A+"61bc1718854db649.jpg", A+"7cac32ce86a18916.jpg", A+"a040d22d9dd8a1f0.jpg", A+"70a01187105a1487.jpg",
+  A+"bfdd7fa5863db23f.jpg", A+"018b79c7e845da69.jpg", A+"606dfb8964b9fa9b.jpg", A+"1b709994798e52ea.jpg"
+];
+// ======================================================
+const $ = s => document.querySelector(s);
+const lagu = $('#lagu'), cover = $('#cover');
+const main = () => lagu.play().catch(() => {});
+if (PAKAI_PEMBUKA) {
+  document.body.classList.add('kunci');
+  $('#buka').onclick = () => { cover.classList.add('buka'); document.body.classList.remove('kunci'); main(); };
+} else {
+  cover.remove();
+  // browser melarang musik otomatis: musik mulai pada sentuhan pertama
+  const mulai = e => { if (!e.target.closest('#musik')) main(); removeEventListener('pointerup', mulai); };
+  addEventListener('pointerup', mulai);
+}
+$('#musik').onclick = () => lagu.paused ? main() : lagu.pause();
+
+const to = new URLSearchParams(location.search).get('to');
+if (to) {
+  document.querySelectorAll('.tamu').forEach(e => e.textContent = to);
+  document.querySelectorAll('input[name=nama]').forEach(e => e.value = to);
+}
+
+FOTO.forEach(src => {
+  const i = new Image(); i.src = src; i.loading = 'lazy'; i.alt = 'Foto Liyanda dan Wiwid';
+  i.onclick = () => { $('#besar img').src = src; $('#besar').style.display = 'flex'; };
+  $('#galeri').append(i);
+});
+$('#besar').onclick = e => e.currentTarget.style.display = 'none';
+
+const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('tampak')), {threshold: .05});
+document.querySelectorAll('.muncul').forEach(e => io.observe(e));
+
+const target = new Date('2027-01-03T13:00:00+07:00');
+function hitung() {
+  let s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+  const v = [[s/86400|0,'Hari'],[s/3600%24|0,'Jam'],[s/60%60|0,'Menit'],[s%60,'Detik']];
+  $('#hitung').innerHTML = v.map(x => `<div><b>${x[0]}</b>${x[1]}</div>`).join('');
+}
+hitung(); setInterval(hitung, 1000);
+
+const siap = URL_SCRIPT.startsWith('https://');
+function tampil(d, atas) {
+  const k = document.createElement('div'), b = document.createElement('b'), p = document.createElement('span');
+  b.textContent = d.nama; p.textContent = d.ucapan; k.append(b, p);
+  atas ? $('#daftar').prepend(k) : $('#daftar').append(k);
+}
+if (siap) fetch(URL_SCRIPT).then(r => r.json()).then(r => r.data.forEach(d => tampil(d))).catch(() => {});
+
+document.querySelectorAll('form').forEach(f => f.onsubmit = async e => {
+  e.preventDefault();
+  const st = f.querySelector('.status'), btn = f.querySelector('button');
+  if (!siap) { st.textContent = 'Formulir belum dihubungkan ke Google Sheet.'; return; }
+  const d = {jenis: f.dataset.jenis, ...Object.fromEntries(new FormData(f))};
+  btn.disabled = true; st.textContent = 'Mengirim...';
+  try {
+    const r = await (await fetch(URL_SCRIPT, {method: 'POST', body: JSON.stringify(d)})).json();
+    if (!r.ok) throw 0;
+    st.textContent = 'Terkirim. Terima kasih!';
+    if (d.jenis === 'tamu') tampil(d, true);
+    f.ucapan.value = '';
+  } catch { st.textContent = 'Gagal mengirim, silakan coba lagi.'; }
+  btn.disabled = false;
+});
+</script>
+</body>
+</html>
